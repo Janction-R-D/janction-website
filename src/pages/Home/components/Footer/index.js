@@ -24,7 +24,11 @@ const HomeFooter = (props) => {
             </a>
           </div>
           <div>
-            <a href="/company" className={styles['m-t']}>
+            <a
+              href="https://jasmylab.com/"
+              target="_blank"
+              className={styles['m-t']}
+            >
               Company
             </a>
             <a href="/">Home</a>
@@ -34,22 +38,22 @@ const HomeFooter = (props) => {
             </a>
           </div>
           <div>
-            <a
+            {/* <a
               href="https://jasmy.co.jp/en.html"
               target="_blank"
               className={styles['m-t']}
             >
               Community
-            </a>
+            </a> */}
             <a href="https://x.com/JANCTION_Global" target="_blank">
-              Twitter
+              X
             </a>
             <a href=" https://t.me/jasmyofficial" target="_blank">
               Telegram
             </a>
-            <a href=" https://gpx.link/" target="_blank">
+            {/* <a href=" https://gpx.link/" target="_blank">
               GPX
-            </a>
+            </a> */}
           </div>
         </div>
       </div>

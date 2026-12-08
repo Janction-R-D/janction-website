@@ -33,29 +33,36 @@ const Footer = (props) => {
             </a>
           </div>
           <div>
-            <a href="/company" className={styles['m-t']}>
+            <a
+              href="https://jasmylab.com/"
+              target="_blank"
+              className={styles['m-t']}
+            >
               Company
             </a>
             <a href="/">Home</a>
-            <a>About</a>
+            <a href="/solution">About</a>
             <a href="https://medium.com/@janctionmgt" target="_blank">
               Articles
             </a>
           </div>
           <div>
-            <a
+            {/* <a
               href="https://jasmy.co.jp/en.html"
               target="_blank"
               className={styles['m-t']}
             >
               Community
-            </a>
+            </a> */}
             <a href="https://x.com/JANCTION_Global" target="_blank">
-              Twitter
+              X
             </a>
             <a href=" https://t.me/jasmyofficial" target="_blank">
               Telegram
             </a>
+            {/* <a href=" https://gpx.link/" target="_blank">
+              GPX
+            </a> */}
           </div>
         </div>
       </div>

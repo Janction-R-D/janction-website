@@ -7,9 +7,9 @@ const Solution = (props) => {
     history.push('/explore');
   };
 
-  const toExplore = () => {
-    history.push('/explore');
-  };
+  // const toExplore = () => {
+  //   history.push('/explore');
+  // };
 
   return (
     <div className={styles['solution-container']}>
@@ -17,10 +17,10 @@ const Solution = (props) => {
         <h1>{slogan.title}</h1>
         <h2>{slogan.subTitle}</h2>
         <p>{slogan.description}</p>
-        <div className={styles['try-it']} onClick={toExplore}>
+        {/* <div className={styles['try-it']} onClick={toExplore}>
           <span>Try it</span>
           <i className="iconfont icon-lt-arrow"></i>
-        </div>
+        </div> */}
       </section>
       <section className={styles['improve']}>
         <hgroup>
