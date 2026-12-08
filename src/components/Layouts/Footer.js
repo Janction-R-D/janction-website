@@ -41,7 +41,7 @@ const Footer = (props) => {
               Company
             </a>
             <a href="/">Home</a>
-            <a>About</a>
+            <a href="/solution">About</a>
             <a href="https://medium.com/@janctionmgt" target="_blank">
               Articles
             </a>
